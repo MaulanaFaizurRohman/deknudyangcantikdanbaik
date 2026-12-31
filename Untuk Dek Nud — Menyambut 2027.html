@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Nadia Agustin Finesya (Dek Nud) — Menyambut 2027 ✨</title>
+
+    <!-- Google Fonts: Cormorant Garamond, Playfair Display, Amiri & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        emeraldNight: '#041512',
+                        midnightTeal: '#07221d',
+                        emeraldCard: '#092a24',
+                        goldPrimary: '#d4af37',
+                        goldLight: '#f3e5ab',
+                        goldDeep: '#9e7b1e',
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', '"Playfair Display"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        arabic: ['"Amiri"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Latar Belakang Emerald Night & Midnight Teal */
+        body {
+            background: radial-gradient(circle at 50% 10%, #0a2e27 0%, #07221d 45%, #041512 100%);
+            min-height: 100vh;
+            color: #f8fafc;
+            overflow-x: hidden;
+            user-select: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        /* Pola Arabesque / Geometri Islami Halus */
+        .islamic-arabesque {
+            background-image: 
+                radial-gradient(circle at 25px 25px, rgba(212, 175, 55, 0.08) 2px, transparent 0),
+                radial-gradient(circle at 75px 75px, rgba(212, 175, 55, 0.08) 2px, transparent 0),
+                linear-gradient(45deg, rgba(212, 175, 55, 0.03) 25%, transparent 25%),
+                linear-gradient(-45deg, rgba(212, 175, 55, 0.03) 25%, transparent 25%);
+            background-size: 100px 100px;
+        }
+
+        /* Kartu Glassmorphism Islami */
+        .glass-islamic {
+            background: linear-gradient(160deg, rgba(9, 42, 36, 0.72) 0%, rgba(4, 21, 18, 0.85) 100%);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(212, 175, 55, 0.28);
+            box-shadow: 0 28px 60px -15px rgba(0, 0, 0, 0.75),
+                        inset 0 1px 1px rgba(243, 229, 171, 0.14);
+        }
+
+        /* Kotak Countdown */
+        .timer-segment {
+            background: rgba(3, 16, 14, 0.7);
+            border: 1px solid rgba(212, 175, 55, 0.22);
+            box-shadow: inset 0 2px 12px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Gradien Teks Emas */
+        .text-gold-shimmer {
+            background: linear-gradient(135deg, #f3e5ab 0%, #d4af37 48%, #f3e5ab 100%);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shimmerText 5s linear infinite;
+        }
+
+        @keyframes shimmerText {
+            to { background-position: 200% center; }
+        }
+
+        /* Tombol Utama Emas */
+        .btn-gold-luxury {
+            background: linear-gradient(135deg, #f3e5ab 0%, #d4af37 55%, #b38b22 100%);
+            color: #041512;
+            box-shadow: 0 10px 28px -6px rgba(212, 175, 55, 0.45);
+            transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .btn-gold-luxury:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 16px 35px -6px rgba(212, 175, 55, 0.65);
+            filter: brightness(1.05);
+        }
+        .btn-gold-luxury:active {
+            transform: scale(0.98);
+        }
+
+        /* Animasi Lentera / Fanoos Mengayun Lembut */
+        @keyframes lanternSway {
+            0%, 100% { transform: rotate(-3.5deg) translateY(0); }
+            50% { transform: rotate(3.5deg) translateY(-4px); }
+        }
+        .lantern-sway {
+            transform-origin: top center;
+            animation: lanternSway 5.5s ease-in-out infinite;
+        }
+        .lantern-sway-delay {
+            transform-origin: top center;
+            animation: lanternSway 6.5s ease-in-out infinite 1.2s;
+        }
+
+        /* Animasi Stempel Segel Amplop */
+        @keyframes sealPulse {
+            0%, 100% { transform: scale(1); box-shadow: 0 0 20px rgba(212, 175, 55, 0.3); }
+            50% { transform: scale(1.04); box-shadow: 0 0 36px rgba(212, 175, 55, 0.65); }
+        }
+        .seal-pulse {
+            animation: sealPulse 3s ease-in-out infinite;
+        }
+
+        @keyframes sealBreak {
+            0% { transform: scale(1) rotate(0deg); opacity: 1; }
+            50% { transform: scale(1.25) rotate(12deg); opacity: 0.8; }
+            100% { transform: scale(0.2) rotate(-25deg); opacity: 0; }
+        }
+        .seal-breaking {
+            animation: sealBreak 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        /* Animasi Fade-in Paragraf Surat */
+        .para-reveal {
+            opacity: 0;
+            transform: translateY(14px);
+            transition: opacity 0.9s ease-out, transform 0.9s ease-out;
+        }
+        .para-reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Scrollbar Halus untuk Area Surat */
+        .letter-container::-webkit-scrollbar {
+            width: 5px;
+        }
+        .letter-container::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 10px;
+        }
+        .letter-container::-webkit-scrollbar-thumb {
+            background: rgba(212, 175, 55, 0.35);
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased relative flex flex-col justify-between">
+
+    <!-- Canvas Kembang Api, Bintang Berkelip & Kelopak Cahaya -->
+    <canvas id="celebrationCanvas" class="fixed inset-0 w-full h-full z-0 cursor-pointer" title="Sentuh atau klik di mana saja untuk menyalakan kembang api ✨"></canvas>
+
+    <!-- Pola Arabesque Islami -->
+    <div class="fixed inset-0 islamic-arabesque pointer-events-none z-0 opacity-80"></div>
+
+    <!-- Cahaya Ambient Bulan & Lentera -->
+    <div class="fixed top-[-100px] left-1/2 -translate-x-1/2 w-[560px] h-[280px] bg-goldPrimary/10 blur-[120px] rounded-full pointer-events-none z-0"></div>
+
+    <!-- =====================================================================
+         DEKORASI ATAS: BULAN SABIT, LENTERA (FANOOS) & KONTROL AUDIO
+    ====================================================================== -->
+    <header class="relative z-20 w-full max-w-4xl mx-auto px-4 pt-4 pb-1 flex items-start justify-between pointer-events-none">
+        <!-- Lentera Kiri -->
+        <div class="lantern-sway pointer-events-none -mt-4 ml-1 sm:ml-6">
+            <svg class="w-11 h-24 sm:w-14 sm:h-28 text-goldPrimary drop-shadow-[0_0_12px_rgba(212,175,55,0.45)]" viewBox="0 0 64 140" fill="none">
+                <line x1="32" y1="0" x2="32" y2="34" stroke="#d4af37" stroke-width="1.5" stroke-dasharray="3 2"/>
+                <circle cx="32" cy="37" r="3.5" stroke="#f3e5ab" stroke-width="1.5"/>
+                <path d="M22 46 L42 46 L47 56 L17 56 Z" fill="#092a24" stroke="#d4af37" stroke-width="1.5"/>
+                <path d="M17 56 L47 56 L43 102 L21 102 Z" fill="url(#lanternGlow)" stroke="#d4af37" stroke-width="1.6"/>
+                <path d="M32 56 L32 102 M24 56 L26 102 M40 56 L38 102" stroke="#d4af37" stroke-width="0.9" stroke-opacity="0.65"/>
+                <circle cx="32" cy="79" r="6" fill="#f3e5ab" opacity="0.85"/>
+                <path d="M21 102 L43 102 L36 114 L28 114 Z" fill="#092a24" stroke="#d4af37" stroke-width="1.5"/>
+                <line x1="32" y1="114" x2="32" y2="128" stroke="#d4af37" stroke-width="1.5"/>
+                <circle cx="32" cy="130" r="2.5" fill="#f3e5ab"/>
+                <defs>
+                    <radialGradient id="lanternGlow" cx="50%" cy="50%" r="55%">
+                        <stop offset="0%" stop-color="#f3e5ab" stop-opacity="0.55"/>
+                        <stop offset="70%" stop-color="#d4af37" stop-opacity="0.18"/>
+                        <stop offset="100%" stop-color="#041512" stop-opacity="0.7"/>
+                    </radialGradient>
+                </defs>
+            </svg>
+        </div>
+
+        <!-- Badge Tengah & Bulan Sabit -->
+        <div class="flex flex-col items-center text-center mt-2 pointer-events-auto">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emeraldCard/80 border border-goldPrimary/30 text-[11px] sm:text-xs tracking-wider uppercase text-goldLight shadow-lg backdrop-blur-md">
+                <svg class="w-3.5 h-3.5 text-goldPrimary" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.389 5.389 0 0 1-4.4 2.26 5.403 5.403 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z"/>
+                </svg>
+                <span>Malam Pergantian Tahun 2027</span>
+            </div>
+            <span class="text-[10px] text-goldLight/60 mt-1.5 tracking-wide">
+                Sentuh langit di mana saja untuk menyalakan kembang api ✨
+            </span>
+        </div>
+
+        <!-- Lentera Kanan + Tombol Musik Latar Lembut -->
+        <div class="flex items-start gap-2 sm:gap-4">
+            <button id="audioToggleBtn" aria-label="Putar atau Hentikan Melodi Lembut" class="pointer-events-auto mt-2 p-2.5 rounded-full bg-emeraldCard/85 border border-goldPrimary/35 text-goldLight hover:border-goldPrimary hover:bg-goldPrimary/15 transition shadow-lg cursor-pointer" title="Melodi Latar Menenangkan">
+                <!-- Ikon Mute (Default sebelum diklik) -->
+                <svg id="iconAudioOff" class="w-4 h-4 sm:w-5 sm:h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2" />
+                </svg>
+                <!-- Ikon Sound On -->
+                <svg id="iconAudioOn" class="w-4 h-4 sm:w-5 sm:h-5 hidden text-goldPrimary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+                </svg>
+            </button>
+
+            <div class="lantern-sway-delay pointer-events-none -mt-4 hidden sm:block mr-4">
+                <svg class="w-12 h-24 text-goldPrimary drop-shadow-[0_0_12px_rgba(212,175,55,0.4)]" viewBox="0 0 64 140" fill="none">
+                    <line x1="32" y1="0" x2="32" y2="34" stroke="#d4af37" stroke-width="1.5" stroke-dasharray="3 2"/>
+                    <circle cx="32" cy="37" r="3.5" stroke="#f3e5ab" stroke-width="1.5"/>
+                    <path d="M22 46 L42 46 L47 56 L17 56 Z" fill="#092a24" stroke="#d4af37" stroke-width="1.5"/>
+                    <path d="M17 56 L47 56 L43 102 L21 102 Z" fill="url(#lanternGlow2)" stroke="#d4af37" stroke-width="1.6"/>
+                    <circle cx="32" cy="79" r="5.5" fill="#f3e5ab" opacity="0.85"/>
+                    <path d="M21 102 L43 102 L36 114 L28 114 Z" fill="#092a24" stroke="#d4af37" stroke-width="1.5"/>
+                    <defs>
+                        <radialGradient id="lanternGlow2" cx="50%" cy="50%" r="55%">
+                            <stop offset="0%" stop-color="#f3e5ab" stop-opacity="0.5"/>
+                            <stop offset="100%" stop-color="#041512" stop-opacity="0.7"/>
+                        </radialGradient>
+                    </defs>
+                </svg>
+            </div>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+         KONTEN UTAMA (TIME-LOCK GATE & KARTU SURAT INTERAKTIF)
+    ====================================================================== -->
+    <main class="relative z-10 flex-grow flex items-center justify-center px-4 py-4 sm:py-6 pointer-events-none">
+        <div class="w-full max-w-2xl mx-auto pointer-events-auto">
+
+            <!-- TAHAP 1: KARTU PENANTIAN / AMPLOP TERSEGEL -->
+            <section id="envelopeGateCard" class="glass-islamic rounded-3xl p-6 sm:p-10 text-center relative overflow-hidden transition-all duration-700">
+                
+                <!-- Bingkai Sudut Islami -->
+                <div class="absolute top-3.5 left-3.5 w-7 h-7 border-t-2 border-l-2 border-goldPrimary/45 rounded-tl-xl pointer-events-none"></div>
+                <div class="absolute top-3.5 right-3.5 w-7 h-7 border-t-2 border-r-2 border-goldPrimary/45 rounded-tr-xl pointer-events-none"></div>
+                <div class="absolute bottom-3.5 left-3.5 w-7 h-7 border-b-2 border-l-2 border-goldPrimary/45 rounded-bl-xl pointer-events-none"></div>
+                <div class="absolute bottom-3.5 right-3.5 w-7 h-7 border-b-2 border-r-2 border-goldPrimary/45 rounded-br-xl pointer-events-none"></div>
+
+                <!-- Kaligrafi Basmalah -->
+                <p class="font-arabic text-2xl sm:text-3xl text-goldLight/95 mb-2 tracking-wide">
+                    بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
+                </p>
+
+                <p class="text-xs sm:text-sm text-emerald-100/75 tracking-wide mb-1">
+                    Sebuah bingkisan doa dan aksara untuk penjaga kalamullah,
+                </p>
+
+                <!-- Nama Penerima -->
+                <h1 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-gold-shimmer leading-tight">
+                    Nadia Agustin Finesya
+                </h1>
+                <p class="font-serif italic text-lg sm:text-xl text-goldLight/90 mt-0.5 mb-5">
+                    ( Dek Nud )
+                </p>
+
+                <!-- Kutipan Penyemangat Penghafal Al-Qur'an -->
+                <div class="max-w-md mx-auto mb-6 px-4 py-2.5 rounded-2xl bg-emeraldNight/60 border border-goldPrimary/20">
+                    <p class="font-serif italic text-sm sm:text-base text-goldLight/85 leading-relaxed">
+                        "Semoga setiap ayat yang kamu jaga di dada menjadi cahaya yang meneduhkan langkahmu hingga ke surga-Nya."
+                    </p>
+                </div>
+
+                <!-- Hitung Mundur Real-Time Menuju 1 Januari 2027 00:00:00 WIB -->
+                <div class="grid grid-cols-4 gap-2.5 sm:gap-4 max-w-md mx-auto mb-7">
+                    <div class="timer-segment rounded-2xl py-3 px-1.5 sm:py-3.5">
+                        <span id="cdDays" class="block font-serif text-2xl sm:text-4xl font-bold text-white tabular-nums">00</span>
+                        <span class="text-[10px] sm:text-xs uppercase tracking-widest text-goldLight/75 mt-1 block">Hari</span>
+                    </div>
+                    <div class="timer-segment rounded-2xl py-3 px-1.5 sm:py-3.5">
+                        <span id="cdHours" class="block font-serif text-2xl sm:text-4xl font-bold text-white tabular-nums">00</span>
+                        <span class="text-[10px] sm:text-xs uppercase tracking-widest text-goldLight/75 mt-1 block">Jam</span>
+                    </div>
+                    <div class="timer-segment rounded-2xl py-3 px-1.5 sm:py-3.5">
+                        <span id="cdMinutes" class="block font-serif text-2xl sm:text-4xl font-bold text-white tabular-nums">00</span>
+                        <span class="text-[10px] sm:text-xs uppercase tracking-widest text-goldLight/75 mt-1 block">Menit</span>
+                    </div>
+                    <div class="timer-segment rounded-2xl py-3 px-1.5 sm:py-3.5 border-goldPrimary/45">
+                        <span id="cdSeconds" class="block font-serif text-2xl sm:text-4xl font-bold text-goldPrimary tabular-nums">00</span>
+                        <span class="text-[10px] sm:text-xs uppercase tracking-widest text-goldLight/75 mt-1 block">Detik</span>
+                    </div>
+                </div>
+
+                <!-- KONDISI A: AMPLOP TERSEGEL (Sebelum 00:00:00 WIB, 1 Januari 2027) -->
+                <div id="lockedEnvelopeBox" class="pt-5 border-t border-goldPrimary/20">
+                    <div class="relative max-w-sm mx-auto rounded-2xl bg-gradient-to-b from-emeraldNight/90 to-midnightTeal/90 border border-goldPrimary/30 p-5 shadow-inner">
+                        <!-- Stempel Emas Tersegel -->
+                        <div class="w-16 h-16 mx-auto mb-3.5 rounded-full bg-gradient-to-br from-goldLight via-goldPrimary to-goldDeep flex items-center justify-center shadow-lg seal-pulse border-2 border-goldLight/60">
+                            <svg class="w-7 h-7 text-emeraldNight" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                            </svg>
+                        </div>
+
+                        <p class="font-serif italic text-base sm:text-lg text-goldLight leading-relaxed">
+                            "Surat ini masih dijaga waktu, baru bisa dibuka tepat saat malam pergantian tahun tiba..."
+                        </p>
+                        <p class="text-[11px] text-emerald-100/60 mt-2">
+                            Target terbuka otomatis: 1 Januari 2027 • 00:00:00 WIB
+                        </p>
+                    </div>
+                </div>
+
+                <!-- KONDISI B: SEGEL TERBUKA (Saat Tepat 00:00:00 WIB atau Mode Preview) -->
+                <div id="unlockedEnvelopeBox" class="hidden pt-5 border-t border-goldPrimary/30">
+                    <div class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-goldPrimary/15 border border-goldPrimary/40 text-goldLight text-xs mb-4">
+                        <span>✨ Selamat Tahun Baru 2027, Dek Nud ✨</span>
+                    </div>
+
+                    <div class="flex flex-col items-center">
+                        <!-- Stempel Emas Siap Dibuka -->
+                        <div id="waxSealIcon" class="w-16 h-16 mb-4 rounded-full bg-gradient-to-br from-goldLight via-goldPrimary to-goldDeep flex items-center justify-center shadow-xl border-2 border-goldLight/80 seal-pulse">
+                            <svg class="w-7 h-7 text-emeraldNight" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 19v-8.93a2 2 0 01.89-1.664l7-4.666a2 2 0 012.22 0l7 4.666A2 2 0 0121 10.07V19M3 19a2 2 0 002 2h14a2 2 0 002-2M3 19l6.75-4.5M21 19l-6.75-4.5M3 10l6.75 4.5M21 10l-6.75 4.5m0 0l-1.14.76a2 2 0 01-2.22 0l-1.14-.76" />
+                            </svg>
+                        </div>
+
+                        <button id="openLetterBtn" class="btn-gold-luxury w-full sm:w-auto px-8 py-4 rounded-2xl font-semibold text-sm sm:text-base tracking-wide inline-flex items-center justify-center gap-2.5 cursor-pointer">
+                            <span>Buka Surat untuk Dek Nud</span>
+                            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAHAP 2: KARTU SURAT ELEGAN (MUNCUL PERLAHAN PER PARAGRAF) -->
+            <section id="letterCardSection" class="hidden glass-islamic rounded-3xl p-6 sm:p-10 relative overflow-hidden">
+                <!-- Ornamen Sudut -->
+                <div class="absolute top-3.5 left-3.5 w-7 h-7 border-t-2 border-l-2 border-goldPrimary/45 rounded-tl-xl pointer-events-none"></div>
+                <div class="absolute top-3.5 right-3.5 w-7 h-7 border-t-2 border-r-2 border-goldPrimary/45 rounded-tr-xl pointer-events-none"></div>
+                <div class="absolute bottom-3.5 left-3.5 w-7 h-7 border-b-2 border-l-2 border-goldPrimary/45 rounded-bl-xl pointer-events-none"></div>
+                <div class="absolute bottom-3.5 right-3.5 w-7 h-7 border-b-2 border-r-2 border-goldPrimary/45 rounded-br-xl pointer-events-none"></div>
+
+                <!-- Header Doa Arab & Identitas Surat -->
+                <div class="text-center border-b border-goldPrimary/25 pb-5 mb-6">
+                    <p class="font-arabic text-2xl sm:text-3xl text-goldLight mb-1">
+                        بَارَكَ اللَّهُ فِي حِفْظِكِ وَخُطَاكِ
+                    </p>
+                    <p class="text-[11px] sm:text-xs text-goldPrimary/85 italic mb-3">
+                        "Semoga Allah memberkahi hafalanmu dan setiap langkahmu"
+                    </p>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-gold-shimmer">
+                        Untuk Nadia Agustin Finesya (Dek Nud)
+                    </h2>
+                    <span class="text-[11px] text-emerald-100/65 tracking-widest uppercase mt-1 block">
+                        Malam Pergantian Tahun • 1 Januari 2027
+                    </span>
+                </div>
+
+                <!-- Isi Surat Lengkap (Fade-in bertahap per paragraf) -->
+                <div id="letterContentArea" class="letter-container space-y-4 text-sm sm:text-[15.5px] text-slate-100/95 leading-[1.85] font-light max-h-[54vh] overflow-y-auto pr-1.5">
+                    <p class="para-reveal font-serif text-goldLight text-base sm:text-lg">
+                        Assalamu’alaikum warahmatullahi wabarakatuh, Dek Nud.
+                    </p>
+
+                    <p class="para-reveal">
+                        Di tengah langkah-langkah yang mas kejar dan lelah yang tak selalu sempat terucap, ada satu nama yang diam-diam selalu ikut menguatkan: <span class="text-goldLight font-medium">dek nud</span>. Di malam pergantian tahun ini, saat jarum waktu berpamitan dan halaman baru mulai tersibak, mas ingin menitipkan sepatah rasa dan sebaris doa—untukmu yang sedang berjuang menjaga ayat-ayat-Nya di dada.
+                    </p>
+
+                    <p class="para-reveal">
+                        Terima kasih ya, dek, sudah menjadi bagian terindah dari cerita tahun ini. Terima kasih atas sabar yang sering kali lebih luas dari langit, atas hadir yang menenangkan meski jarak dan kesibukan kerap membatasi. Semoga di tahun yang akan datang, Allah melapangkan setiap jalan kita, memudahkan urusan yang sempat terasa berat, dan menguatkan hafalanmu hingga menjadi cahaya di dunia maupun akhirat.
+                    </p>
+
+                    <p class="para-reveal">
+                        Jika selama ini ada kata, sikap, atau diamku yang membuat adek merasa kurang nyaman—sungguh, maafkan mas. Barangkali itu bukan karena kurang sayang, melainkan karena mas masih terus belajar mengeja bahasa hatimu, memahami hal-hal kecil yang belum sempat mas pahami.
+                    </p>
+
+                    <p class="para-reveal">
+                        Dan jika boleh jujur tentang satu hal yang paling mas inginkan saat ini, pintaku sederhana saja: tetaplah berjalan di sampingku. Bukan karena kamu sempurna, melainkan karena mas ingin mencintai dek nud apa adanya—dengan segala lelah dan kelebihanmu, juga dengan segala kekurangan yang justru membuatmu terasa nyata.
+                    </p>
+
+                    <p class="para-reveal">
+                        Semoga setiap langkah yang kita tapaki selalu berada dalam ridho Allah SWT. Semoga rasa ini tumbuh sebagai cinta karena-Nya—yang menuntun kita saling menjaga, saling mendoakan, dan kelak dipersatukan dalam ikatan yang paling diridhoi-Nya.
+                    </p>
+
+                    <div class="para-reveal pt-3">
+                        <p class="font-serif italic text-goldLight text-base sm:text-lg">
+                            Dari seseorang yang selalu mendoakanmu,
+                        </p>
+                        <p class="font-serif font-bold text-xl text-goldPrimary mt-0.5">
+                            Mas (Maulana Faizur Rohman)
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Kartu Doa Interaktif di Bagian Bawah Surat -->
+                <div id="interactivePrayerCard" class="para-reveal mt-7 pt-6 border-t border-goldPrimary/25 text-center">
+                    <button id="aamiinActionBtn" class="btn-gold-luxury px-7 py-3.5 rounded-2xl font-semibold text-sm sm:text-base inline-flex items-center justify-center gap-2 cursor-pointer">
+                        <span>Aamiin-kan Doa Ini 🤲</span>
+                    </button>
+
+                    <!-- Respon Manis Setelah Tombol Aamiin Diklik -->
+                    <div id="aamiinReplyBox" class="hidden mt-5 p-5 rounded-2xl bg-emeraldNight/80 border border-goldPrimary/35 text-left sm:text-center transition-all duration-500">
+                        <p class="font-serif text-lg sm:text-xl text-goldLight font-semibold mb-1.5">
+                            Aamiin Ya Rabbal ‘Alamin ✨
+                        </p>
+                        <p class="text-xs sm:text-sm text-emerald-100/90 leading-relaxed mb-4">
+                            Terima kasih sudah mengaminkan doa-doa baik ini, Dek Nud. Semoga Allah senantiasa menjagamu, memudahkan hafalanmu, dan merestui langkah kita di tahun 2027 ini.
+                        </p>
+
+                        <!-- Tombol Salin / Kirim Balasan ke WhatsApp Mas -->
+                        <div class="flex flex-col sm:flex-row items-center justify-center gap-2.5">
+                            <a id="waReplyLink" href="https://wa.me/?text=Aamiin%20Ya%20Rabbal%20'Alamin%20%E2%9C%A8%20Terima%20kasih%20banyak%20Mas%20untuk%20surat%20dan%20doa%20indah%20di%20malam%20tahun%20baru%202027%20ini.%20Semoga%20Allah%20selalu%20meridhoi%20langkah%20kita%20%F0%9F%A4%B2" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-emerald-600/30 hover:bg-emerald-600/45 border border-emerald-400/40 text-emerald-100 text-xs sm:text-sm font-medium inline-flex items-center justify-center gap-2 transition">
+                                <span>Kirim Balasan ke WhatsApp Mas</span>
+                            </a>
+                            <button id="copyReplyBtn" class="w-full sm:w-auto px-4 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 border border-goldPrimary/30 text-goldLight text-xs sm:text-sm transition cursor-pointer">
+                                Salin Pesan Balasan
+                            </button>
+                        </div>
+                        <p id="copyFeedback" class="hidden text-[11px] text-goldPrimary mt-2">
+                            Pesan balasan berhasil disalin! ✨
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- =====================================================================
+         FOOTER
+    ====================================================================== -->
+    <footer class="relative z-20 w-full max-w-4xl mx-auto px-4 py-3.5 flex items-center justify-center text-[11px] text-emerald-100/55">
+        <p class="text-center">
+            Dirangkai dengan doa tulus • <span class="text-goldLight/80">Mas & Dek Nud</span> • 2027
+        </p>
+    </footer>
+
+    <script>
+        /**
+         * ============================================================================
+         * 1. KONFIGURASI TIME-LOCK TEPAT PUKUL 00:00:00 WIB (1 JANUARI 2027)
+         * ============================================================================
+         */
+        // 1 Januari 2027 00:00:00 WIB (UTC+7) setara dengan 31 Desember 2026 17:00:00 UTC
+        const TARGET_WIB_TIMESTAMP = Date.UTC(2026, 11, 31, 17, 0, 0);
+
+        let isUnlocked = false;
+        let timerInterval = null;
+
+        const elDays = document.getElementById('cdDays');
+        const elHours = document.getElementById('cdHours');
+        const elMinutes = document.getElementById('cdMinutes');
+        const elSeconds = document.getElementById('cdSeconds');
+
+        const lockedEnvelopeBox = document.getElementById('lockedEnvelopeBox');
+        const unlockedEnvelopeBox = document.getElementById('unlockedEnvelopeBox');
+        const envelopeGateCard = document.getElementById('envelopeGateCard');
+        const letterCardSection = document.getElementById('letterCardSection');
+
+        function padZero(val) {
+            return val < 10 ? '0' + val : String(val);
+        }
+
+        function checkTimeAndRender() {
+            const nowUTC = Date.now();
+            const remaining = TARGET_WIB_TIMESTAMP - nowUTC;
+
+            if (remaining <= 0) {
+                elDays.textContent = '00';
+                elHours.textContent = '00';
+                elMinutes.textContent = '00';
+                elSeconds.textContent = '00';
+                activateUnlockedState();
+                if (timerInterval) clearInterval(timerInterval);
+                return;
+            }
+
+            const days = Math.floor(remaining / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((remaining % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((remaining % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((remaining % (1000 * 60)) / 1000);
+
+            elDays.textContent = padZero(days);
+            elHours.textContent = padZero(hours);
+            elMinutes.textContent = padZero(minutes);
+            elSeconds.textContent = padZero(seconds);
+        }
+
+        function activateUnlockedState() {
+            if (isUnlocked) return;
+            isUnlocked = true;
+
+            lockedEnvelopeBox.classList.add('hidden');
+            unlockedEnvelopeBox.classList.remove('hidden');
+
+            // Luncurkan variasi kembang api perayaan otomatis
+            launchGrandCelebration();
+        }
+
+        /**
+         * ============================================================================
+         * 2. ANIMASI BUKA SEGEL AMPLOP & REVEAL SURAT BERTAHAP PER PARAGRAF
+         * ============================================================================
+         */
+        const openLetterBtn = document.getElementById('openLetterBtn');
+        const waxSealIcon = document.getElementById('waxSealIcon');
+
+        openLetterBtn.addEventListener('click', () => {
+            // Efek segel emas pecah/terbuka
+            waxSealIcon.classList.add('seal-breaking');
+            playGentleChime();
+            launchGrandCelebration();
+
+            setTimeout(() => {
+                envelopeGateCard.classList.add('hidden');
+                letterCardSection.classList.remove('hidden');
+                revealParagraphsSequentially();
+            }, 520);
+        });
+
+        function revealParagraphsSequentially() {
+            const paragraphs = document.querySelectorAll('.para-reveal');
+            paragraphs.forEach((p) => p.classList.remove('visible'));
+
+            paragraphs.forEach((p, index) => {
+                setTimeout(() => {
+                    p.classList.add('visible');
+                }, 280 + index * 550);
+            });
+        }
+
+        // Tombol Interaktif "Aamiin-kan Doa Ini"
+        const aamiinActionBtn = document.getElementById('aamiinActionBtn');
+        const aamiinReplyBox = document.getElementById('aamiinReplyBox');
+
+        aamiinActionBtn.addEventListener('click', () => {
+            aamiinActionBtn.innerHTML = '<span>Doa Telah Diaminkan ✨</span>';
+            aamiinReplyBox.classList.remove('hidden');
+            playGentleChime();
+            spawnGoldenPetals(55);
+            launchGrandCelebration();
+        });
+
+        // Fitur Salin Pesan Balasan ke Clipboard
+        const copyReplyBtn = document.getElementById('copyReplyBtn');
+        const copyFeedback = document.getElementById('copyFeedback');
+        copyReplyBtn.addEventListener('click', () => {
+            const replyText = "Aamiin Ya Rabbal 'Alamin ✨ Terima kasih banyak Mas untuk surat dan doa indah di malam tahun baru 2027 ini. Semoga Allah selalu meridhoi langkah kita 🤲";
+            const tempInput = document.createElement('textarea');
+            tempInput.value = replyText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            copyFeedback.classList.remove('hidden');
+            setTimeout(() => copyFeedback.classList.add('hidden'), 3000);
+        });
+
+        /**
+         * ============================================================================
+         * 3. WEB AUDIO API: MELODI GAMELAN-ISLAMI LEMBUT TANPA FILE EKSTERNAL
+         * ============================================================================
+         */
+        let audioCtx = null;
+        let isAudioPlaying = false;
+        let melodyInterval = null;
+
+        const audioToggleBtn = document.getElementById('audioToggleBtn');
+        const iconAudioOff = document.getElementById('iconAudioOff');
+        const iconAudioOn = document.getElementById('iconAudioOn');
+
+        // Skala pentatonik menenangkan bernuansa Timur Tengah / Slendro lembut (Hz)
+        const calmingNotes = [293.66, 329.63, 392.00, 440.00, 523.25, 587.33, 659.25];
+        let noteStep = 0;
+
+        function playSoftNote(freq, duration = 2.4, volume = 0.035) {
+            if (!audioCtx) return;
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+
+            gain.gain.setValueAtTime(0.0001, audioCtx.currentTime);
+            gain.gain.exponentialRampToValueAtTime(volume, audioCtx.currentTime + 0.15);
+            gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + duration);
+
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+
+            osc.start();
+            osc.stop(audioCtx.currentTime + duration);
+        }
+
+        function playGentleChime() {
+            if (!audioCtx) {
+                audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            }
+            if (audioCtx.state === 'suspended') audioCtx.resume();
+            playSoftNote(587.33, 1.8, 0.05);
+            setTimeout(() => playSoftNote(880.00, 2.2, 0.04), 180);
+        }
+
+        function startAmbientMelody() {
+            if (!audioCtx) {
+                audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            }
+            if (audioCtx.state === 'suspended') audioCtx.resume();
+
+            isAudioPlaying = true;
+            iconAudioOff.classList.add('hidden');
+            iconAudioOn.classList.remove('hidden');
+
+            const pattern = [0, 2, 3, 5, 4, 3, 2, 1];
+            const triggerNote = () => {
+                if (!isAudioPlaying) return;
+                const noteFreq = calmingNotes[pattern[noteStep % pattern.length]];
+                playSoftNote(noteFreq, 2.8, 0.032);
+                if (noteStep % 4 === 0) {
+                    playSoftNote(noteFreq / 2, 3.5, 0.025); // Nada bass hangat
+                }
+                noteStep++;
+            };
+
+            triggerNote();
+            melodyInterval = setInterval(triggerNote, 1350);
+        }
+
+        function stopAmbientMelody() {
+            isAudioPlaying = false;
+            if (melodyInterval) clearInterval(melodyInterval);
+            iconAudioOn.classList.add('hidden');
+            iconAudioOff.classList.remove('hidden');
+        }
+
+        audioToggleBtn.addEventListener('click', () => {
+            if (!isAudioPlaying) {
+                startAmbientMelody();
+            } else {
+                stopAmbientMelody();
+            }
+        });
+
+        /**
+         * ============================================================================
+         * 4. CANVAS KEMBANG API INTERAKTIF & BERVARIASI (BERTINGKAT, BINTANG, HATI)
+         * ============================================================================
+         */
+        const canvas = document.getElementById('celebrationCanvas');
+        const ctx = canvas.getContext('2d');
+
+        let cw = canvas.width = window.innerWidth;
+        let ch = canvas.height = window.innerHeight;
+
+        window.addEventListener('resize', () => {
+            cw = canvas.width = window.innerWidth;
+            ch = canvas.height = window.innerHeight;
+            createStarfield();
+        });
+
+        let stars = [];
+        let rockets = [];
+        let sparks = [];
+        let goldenPetals = [];
+
+        const palette = ['#d4af37', '#f3e5ab', '#34d399', '#6ee7b7', '#ffffff', '#fde68a'];
+
+        function createStarfield() {
+            stars = [];
+            const total = Math.min(140, Math.floor((cw * ch) / 8500));
+            for (let i = 0; i < total; i++) {
+                stars.push({
+                    x: Math.random() * cw,
+                    y: Math.random() * ch,
+                    r: Math.random() * 1.5 + 0.3,
+                    alpha: Math.random(),
+                    delta: (Math.random() * 0.015 + 0.004) * (Math.random() > 0.5 ? 1 : -1),
+                    gold: Math.random() > 0.65
+                });
+            }
+        }
+
+        // Meluncurkan roket kembang api menuju titik (tx, ty)
+        function launchFirework(tx, ty, forcedType = null) {
+            const types = ['chrysanthemum', 'ring', 'heart', 'star'];
+            const chosenType = forcedType || types[Math.floor(Math.random() * types.length)];
+            const startX = tx + (Math.random() - 0.5) * 90;
+
+            rockets.push({
+                x: startX,
+                y: ch,
+                tx: tx,
+                ty: ty,
+                vx: (tx - startX) * 0.035,
+                vy: -Math.sqrt(2 * 0.14 * (ch - ty)) * 0.96,
+                color: palette[Math.floor(Math.random() * palette.length)],
+                type: chosenType,
+                trail: []
+            });
+        }
+
+        function explodeFirework(x, y, type, baseColor) {
+            const secondaryColor = palette[Math.floor(Math.random() * palette.length)];
+
+            if (type === 'heart') {
+                // Variasi Bentuk Hati Halus
+                const count = 48;
+                for (let i = 0; i < count; i++) {
+                    const t = (Math.PI * 2 * i) / count;
+                    const hx = 16 * Math.pow(Math.sin(t), 3);
+                    const hy = -(13 * Math.cos(t) - 5 * Math.cos(2 * t) - 2 * Math.cos(3 * t) - Math.cos(4 * t));
+                    sparks.push({
+                        x, y,
+                        vx: hx * 0.16,
+                        vy: hy * 0.16,
+                        alpha: 1,
+                        decay: 0.014,
+                        color: i % 2 === 0 ? '#f3e5ab' : '#d4af37',
+                        size: 2.1
+                    });
+                }
+            } else if (type === 'star') {
+                // Variasi Bentuk Bintang 5 Sudut
+                const points = 5;
+                const count = 50;
+                for (let i = 0; i < count; i++) {
+                    const angle = (Math.PI * 2 * i) / count;
+                    const starRadius = 2.4 + 1.3 * Math.cos(points * angle);
+                    sparks.push({
+                        x, y,
+                        vx: Math.cos(angle) * starRadius,
+                        vy: Math.sin(angle) * starRadius,
+                        alpha: 1,
+                        decay: 0.014,
+                        color: i % 3 === 0 ? '#34d399' : '#f3e5ab',
+                        size: 2
+                    });
+                }
+            } else if (type === 'ring') {
+                // Variasi Cincin Ganda Zamrud & Emas
+                for (let ring = 1; ring <= 2; ring++) {
+                    const count = ring * 26;
+                    const speed = ring * 1.9;
+                    for (let i = 0; i < count; i++) {
+                        const angle = (Math.PI * 2 * i) / count;
+                        sparks.push({
+                            x, y,
+                            vx: Math.cos(angle) * speed,
+                            vy: Math.sin(angle) * speed,
+                            alpha: 1,
+                            decay: 0.013,
+                            color: ring === 1 ? '#d4af37' : '#6ee7b7',
+                            size: ring === 1 ? 2.2 : 1.7
+                        });
+                    }
+                }
+            } else {
+                // Mekar Chrysanthemum Bertingkat Klasik
+                const count = 54;
+                for (let i = 0; i < count; i++) {
+                    const angle = (Math.PI * 2 * i) / count + (Math.random() * 0.15);
+                    const speed = Math.random() * 3.4 + 0.9;
+                    sparks.push({
+                        x, y,
+                        vx: Math.cos(angle) * speed,
+                        vy: Math.sin(angle) * speed,
+                        alpha: 1,
+                        decay: Math.random() * 0.012 + 0.011,
+                        color: i % 2 === 0 ? baseColor : secondaryColor,
+                        size: Math.random() * 2 + 1.1
+                    });
+                }
+            }
+        }
+
+        function launchGrandCelebration() {
+            const types = ['ring', 'heart', 'star', 'chrysanthemum', 'heart'];
+            types.forEach((t, idx) => {
+                setTimeout(() => {
+                    const rx = cw * (0.18 + Math.random() * 0.64);
+                    const ry = ch * (0.14 + Math.random() * 0.34);
+                    launchFirework(rx, ry, t);
+                }, idx * 360);
+            });
+        }
+
+        function spawnGoldenPetals(count) {
+            for (let i = 0; i < count; i++) {
+                goldenPetals.push({
+                    x: Math.random() * cw,
+                    y: -20 - Math.random() * 140,
+                    vx: (Math.random() - 0.5) * 1.3,
+                    vy: Math.random() * 1.5 + 0.8,
+                    size: Math.random() * 5.5 + 3,
+                    rot: Math.random() * Math.PI * 2,
+                    vRot: (Math.random() - 0.5) * 0.04,
+                    alpha: Math.random() * 0.5 + 0.45
+                });
+            }
+        }
+
+        // Interaktif: Klik / Sentuh layar di mana saja untuk meluncurkan kembang api
+        canvas.addEventListener('pointerdown', (e) => {
+            const rect = canvas.getBoundingClientRect();
+            const clickX = e.clientX - rect.left;
+            const clickY = Math.min(e.clientY - rect.top, ch * 0.65);
+            launchFirework(clickX, clickY);
+        });
+
+        // Kembang api latar otomatis berkala
+        setInterval(() => {
+            if (document.hidden) return;
+            const rx = cw * (0.15 + Math.random() * 0.7);
+            const ry = ch * (0.14 + Math.random() * 0.32);
+            launchFirework(rx, ry);
+        }, isUnlocked ? 2400 : 3800);
+
+        function renderCanvasLoop() {
+            ctx.clearRect(0, 0, cw, ch);
+
+            // 1. Gambar Bintang Berkelip
+            for (const s of stars) {
+                s.alpha += s.delta;
+                if (s.alpha >= 1 || s.alpha <= 0.15) s.delta = -s.delta;
+                ctx.beginPath();
+                ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+                ctx.fillStyle = s.gold
+                    ? `rgba(212, 175, 55, ${s.alpha})`
+                    : `rgba(248, 250, 252, ${s.alpha * 0.8})`;
+                ctx.fill();
+            }
+
+            // 2. Gambar Roket Naik
+            for (let i = rockets.length - 1; i >= 0; i--) {
+                const r = rockets[i];
+                r.trail.push({ x: r.x, y: r.y });
+                if (r.trail.length > 7) r.trail.shift();
+
+                r.x += r.vx;
+                r.y += r.vy;
+                r.vy += 0.12;
+
+                // Jejak cahaya roket
+                for (let t = 0; t < r.trail.length; t++) {
+                    const pt = r.trail[t];
+                    ctx.beginPath();
+                    ctx.arc(pt.x, pt.y, 1.5, 0, Math.PI * 2);
+                    ctx.fillStyle = `rgba(243, 229, 171, ${(t + 1) / r.trail.length * 0.6})`;
+                    ctx.fill();
+                }
+
+                if (r.vy >= -0.8 || r.y <= r.ty) {
+                    explodeFirework(r.x, r.y, r.type, r.color);
+                    rockets.splice(i, 1);
+                }
+            }
+
+            // 3. Gambar Percikan Kembang Api
+            for (let i = sparks.length - 1; i >= 0; i--) {
+                const sp = sparks[i];
+                sp.x += sp.vx;
+                sp.y += sp.vy;
+                sp.vy += 0.025; // gravitasi lembut
+                sp.vx *= 0.985;
+                sp.alpha -= sp.decay;
+
+                if (sp.alpha <= 0) {
+                    sparks.splice(i, 1);
+                    continue;
+                }
+
+                ctx.save();
+                ctx.globalAlpha = sp.alpha;
+                ctx.beginPath();
+                ctx.arc(sp.x, sp.y, sp.size, 0, Math.PI * 2);
+                ctx.fillStyle = sp.color;
+                ctx.shadowColor = sp.color;
+                ctx.shadowBlur = 6;
+                ctx.fill();
+                ctx.restore();
+            }
+
+            // 4. Gambar Kelopak Cahaya Emas
+            for (let i = goldenPetals.length - 1; i >= 0; i--) {
+                const p = goldenPetals[i];
+                p.x += p.vx + Math.sin(p.y * 0.02) * 0.45;
+                p.y += p.vy;
+                p.rot += p.vRot;
+
+                if (p.y > ch + 25) {
+                    goldenPetals.splice(i, 1);
+                    continue;
+                }
+
+                ctx.save();
+                ctx.translate(p.x, p.y);
+                ctx.rotate(p.rot);
+                ctx.globalAlpha = p.alpha;
+                ctx.fillStyle = '#f3e5ab';
+                ctx.shadowColor = '#d4af37';
+                ctx.shadowBlur = 8;
+                ctx.beginPath();
+                ctx.ellipse(0, 0, p.size, p.size * 0.45, 0, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.restore();
+            }
+
+            requestAnimationFrame(renderCanvasLoop);
+        }
+
+        window.onload = function () {
+            createStarfield();
+            renderCanvasLoop();
+            checkTimeAndRender();
+            timerInterval = setInterval(checkTimeAndRender, 1000);
+        };
+    </script>
+</body>
+</html>
